@@ -1,3 +1,5 @@
+
+▶️ **[Play the WebGL demo](https://ahsan-rana007.github.io/Bounce-Jim-Stairs-/)**
 Stairs
 
 Stairs is an endless arcade game where players climb as far as they can while avoiding spikes. Timing and concentration decide how high each run goes.
